@@ -1,1 +1,1 @@
-Welcome to the ThinkSharp.FeatureTour wiki!
+Welcome to the FeatureTour.Documentation wiki!
