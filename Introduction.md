@@ -1,5 +1,3 @@
-**Welcome to the FeatureTour documentation wiki.**
-
 # Introduction
 
 **FeatureTour** is an easy to use component that allows developers to enrich their WPF applications with interactive tutorials.  Each tutorial (or tour) is an ordered list of steps, the user can pass through. Each step represents a popup that can be placed nearby an `UIElement` of the WPF application.
