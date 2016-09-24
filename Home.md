@@ -1,4 +1,4 @@
-**Welcome to the FeatureTour documentation wiki.**
+**Welcome to the FeatureTour wiki**
 
 **Introduction**
 
