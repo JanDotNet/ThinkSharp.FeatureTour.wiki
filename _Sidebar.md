@@ -8,7 +8,7 @@
 * [Popup Placement](https://github.com/JanDotNet/ThinkSharp.FeatureTour/wiki/Popup-Placement)
 * [Tour Definition](https://github.com/JanDotNet/ThinkSharp.FeatureTour/wiki/Tour-Definition)
 * [Tour Navigation](https://github.com/JanDotNet/ThinkSharp.FeatureTour/wiki/Tour-Navigation)
-* Styling
+* [Styling](https://github.com/JanDotNet/ThinkSharp.FeatureTour/wiki/Styling)
 * Theming
 * Localization
 * Logging
