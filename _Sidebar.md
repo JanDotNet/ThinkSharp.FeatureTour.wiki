@@ -1,7 +1,6 @@
 **Introduction**
 
 * [Introduction](https://github.com/JanDotNet/ThinkSharp.FeatureTour/wiki/Introduction#introduction)
-* [Popup Composition](https://github.com/JanDotNet/ThinkSharp.FeatureTour/wiki/Introduction#popup-composition)
 
 **API**
 
