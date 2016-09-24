@@ -10,5 +10,5 @@
 * [Tour Navigation](https://github.com/JanDotNet/ThinkSharp.FeatureTour/wiki/Tour-Navigation)
 * [Styling](https://github.com/JanDotNet/ThinkSharp.FeatureTour/wiki/Styling)
 * Theming
-* Localization
+* [Localization](https://github.com/JanDotNet/ThinkSharp.FeatureTour/wiki/Localization)
 * Logging
