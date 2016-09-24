@@ -11,4 +11,4 @@
 * [Styling](https://github.com/JanDotNet/ThinkSharp.FeatureTour/wiki/Styling)
 * Theming
 * [Localization](https://github.com/JanDotNet/ThinkSharp.FeatureTour/wiki/Localization)
-* Logging
+* [Logging](https://github.com/JanDotNet/ThinkSharp.FeatureTour/wiki/Logging)
