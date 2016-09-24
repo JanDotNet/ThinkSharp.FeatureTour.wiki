@@ -1,5 +1,3 @@
-**Welcome to the FeatureTour wiki**
-
 **Introduction**
 
 * [Introduction](https://github.com/JanDotNet/ThinkSharp.FeatureTour/wiki/Introduction#introduction)
