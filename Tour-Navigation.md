@@ -22,7 +22,7 @@ navigator.IfCurrentStepEquals("StepID").Close();
 Imagine the user runs an active tour and arrives the step "CreateItem". The popup requests the user to create a new item and the next button is not shown. The logic, that creates a new item, can be simply extended by the following code:
 
 ``` C#
-if (itemWasCreatedSucessfully)
+if (itemWasCreatedSuccessfully)
 {
     var navigator = FeatureTour.CreateNavigator();
     navigator.IfCurrentStepEquals("CreateItem").GoNext();
