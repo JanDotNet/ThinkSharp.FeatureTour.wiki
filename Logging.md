@@ -1,4 +1,4 @@
-FeatureTour uses an internal logging library. Per default, that library log to the console.
+FeatureTour uses an internal logging library. Per default, that library logs to the console.
 
 Use `Log.SetLogger` to use a custom logger:
 
