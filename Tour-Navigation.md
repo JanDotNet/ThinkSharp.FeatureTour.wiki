@@ -70,6 +70,7 @@ var navigator = FeatureTour.CreateNavigator();
 navigator.OnStepEntered("StepID").Execute(enteredStep => { /* ActionToExecute */ });
 navigator.OnStepEntering("StepID").Execute(enteringStep => { /* ActionToExecute */ });
 navigator.OnStepLeft("StepID").Execute(leavedStep => { /* ActionToExecute */ });
+navigator.OnClosed().Execute(currentStep => { /* ActionToExecute */ });
 ```
 
 **UseCase**
