@@ -4,11 +4,14 @@ There are 2 model classes that are used to define tours: `Tour` and `Step`.
 
 The Tour class has basically a list of `Steps` and a method `Start` that starts the tour. The property `ShowNextButtonDefault` determines if the next button for each step is shown or not. The behavior can be overwritten for each step separately (`Step.ShowNextButton`).
 
+Usually, the Next button is only enabled if the element, associated with the next step, is already loaded. If the property `EnableNextButtonAlways` is set to true, the next button will be always enabled. In cases where the next element becomes not loaded (e.g. during `IFeatureTourNavigator.OnStepEntering`), the behavior is undefined.
+
 ``` C#
 public class Tour
 {
     public string Name { get; set; }
     public bool ShowNextButtonDefault { get; set; }
+    public bool EnableNextButtonAlways { get; set; }
     public Step[] Steps { get; set; }
     public void Start() { /* ... */ }
 }
