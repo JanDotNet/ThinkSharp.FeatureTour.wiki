@@ -1,5 +1,6 @@
 **Introduction**
 
+* [Release Notes](https://github.com/JanDotNet/ThinkSharp.FeatureTour/wiki/Release-Notes)
 * [Overview](https://github.com/JanDotNet/ThinkSharp.FeatureTour/wiki/Introduction#introduction)
 
 **API**
