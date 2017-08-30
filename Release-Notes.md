@@ -2,6 +2,17 @@
 
 ***
 
+
+## Version 2.0.0
+
+### Enhancements
+
+* [#5 Preparing FeatureTour to be open source ](https://github.com/JanDotNet/ThinkSharp.FeatureTour/issues/5)
+
+  * Removed licensing stuff
+
+  * Assembly is not signed anymore
+
 ## Version 1.2.0
 
 ### Enhancements
